@@ -1,0 +1,180 @@
+body {
+  margin: 0;
+  background: #0f0f0f;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 0;
+}
+
+/* Movie Selection */
+
+.movie-list {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.movie-btn {
+  background: #1e1e1e;
+  color: white;
+  border: 1px solid #444;
+  padding: 12px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 15px;
+}
+
+.movie-btn:hover {
+  background: #d62828;
+}
+
+.active-movie {
+  background: #d62828;
+}
+
+/* Details Section */
+
+.details {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  margin-bottom: 50px;
+}
+
+.poster img {
+  width: 300px;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.info {
+  flex: 1;
+}
+
+.info h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.rating {
+  color: gold;
+  margin-bottom: 15px;
+}
+
+.meta {
+  color: #bbbbbb;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.description {
+  color: #dddddd;
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+/* Date Section */
+
+.date-section {
+  border-top: 1px solid #333;
+  padding-top: 30px;
+}
+
+.date-section h2 {
+  margin-bottom: 20px;
+}
+
+.dates {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.date {
+  width: 80px;
+  height: 90px;
+  background: #1d1d1d;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.date:hover {
+  background: #d62828;
+}
+
+.active-date {
+  background: #d62828;
+}
+
+.date span {
+  display: block;
+  font-size: 12px;
+}
+
+.date h3 {
+  margin: 8px 0;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .details {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .poster img {
+    width: 250px;
+    height: 370px;
+  }
+
+  .info h1 {
+    font-size: 30px;
+  }
+
+  .movie-list {
+    justify-content: center;
+  }
+
+  .dates {
+    justify-content: center;
+  }
+
+}
+.book-button-container {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.book-btn {
+    background: #e50914;
+    color: white;
+    border: none;
+    padding: 14px 40px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.book-btn:hover {
+    background: #b20710;
+    transform: scale(1.05);
+}
